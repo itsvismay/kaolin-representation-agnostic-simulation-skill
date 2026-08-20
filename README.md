@@ -9,6 +9,14 @@ It knows how to set up, run, debug, and visualize a sim across every supported i
 k3d / gsplat / polyscope / 3dgrut / dash3d, and **couple a soft-body sim with NVIDIA Newton** (rigid
 bodies, articulated robots, MPM granular materials).
 
+## Demo
+
+A soft Simplicits cube dropped onto a Newton rigid-body cube — built end-to-end with the skill's
+`references/newton-coupling.md` pipeline (shared `SimplicitsModel`, `SimplicitsSolver` + Newton
+`SolverSemiImplicit`) and rendered headlessly in polyscope:
+
+![Simplicits soft cube falling onto a Newton rigid body, rendered in polyscope](examples/newton_coupling_demo.gif)
+
 ## What it does
 
 - **Prompt → spec:** turns a loose request ("drop a fox on the floor") into an explicit, fully-resolved
